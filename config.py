@@ -1,4 +1,5 @@
+import os
 CHANNEL_USERNAME = '@'  # Основоной админ канал для юзеров
-TOKEN = "7160522873:AAG6xK81Zvq96PMfV59dZGFDLg4i0Af0OXg"  # Токен бота
-PAYMENT_TOKEN = '13459:AAWdM9gvN5GXqXwu2ebpNRP6FodaMIPcHBu' #Токен платежки
+TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]  # Токен бота
+PAYMENT_TOKEN = os.environ["PAYMENT_API_TOKEN"] #Токен платежки
 ADMIN_CHANNEL = '@' #Админ канал для логов выплат
